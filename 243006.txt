@@ -1,0 +1,21 @@
+Documentation
+9. git checkout -b "feature-search-books"
+10. git add .\SI2026Lab1Main.java , git commit -m "Implement book search"
+11. git push origin feature-search-books
+12. git checkout master, git merge feature-search-books
+13. PS C:\Users\Naum\Documents\GitProjects\SI_2026_Lab1_243006> git log --oneline --graph --all
+* 97d66c8 (origin/master, origin/feature-search-books, feature-search-books) Implement book search
+* 186f9a0 Add starter code
+* 4a335cd Initial commit
+PS C:\Users\Naum\Documents\GitProjects\SI_2026_Lab1_243006>
+14. git push origin master
+15. git branch "feature-borrow-book" , git branch "feature-genre-report"
+16. git add .\SI2026Lab1Main.java, git commit -m "Implement borrow book"
+17. git add .\SI2026Lab1Main.java, git commit -m "Update borrow message on master"
+18. git checkout git feature-genre-report , git add .\SI2026Lab1Main.java , git commit -m "Implement genre report"
+19. git push origin feature-borrow-book
+20.  git push origin feature-genre-report
+22.  Да имаше конфкликт го решив со ort стратегија merge commit
+23.  Да пак имаше конфликт затоа што векје имаше други commits на мастер кои ги нема на бренчот па мораше со ort да се направи merge commit
+24. ORT
+25. git push origin master

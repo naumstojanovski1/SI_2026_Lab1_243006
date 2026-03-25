@@ -1,0 +1,17 @@
+$ git log --oneline --graph --all
+*   f9783a4 (HEAD -> master, origin/master) Merge branch 'feature-borrow-book'
+|\
+| *   f5a9f9d (feature-borrow-book) Merge branch 'master' into feature-borrow-book
+| |\
+| * | d1a1b26 (origin/feature-borrow-book) Implement borrow book
+* | |   0a01c2b Merge branch 'feature-genre-report'
+|\ \ \
+| |_|/
+|/| |
+| * | 4930ba2 (origin/feature-genre-report, feature-genre-report) Implement genre report
+| |/
+* / bce516c Update borrow book on master
+|/
+* 97d66c8 (origin/feature-search-books, feature-search-books) Implement book search
+* 186f9a0 Add starter code
+* 4a335cd Initial commit
